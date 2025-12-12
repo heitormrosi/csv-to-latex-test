@@ -1,0 +1,53 @@
+\documentclass[10pt, twocolumn]{exam}
+\usepackage[top=0.5cm, bottom=0.8cm, left=1cm, right=1cm]{geometry}
+\usepackage[brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{upquote}
+\usepackage{enumitem}
+\setlength{\columnsep}{0.8cm}
+\setlength{\columnseprule}{0.2pt}
+
+% Customiza a numeração das questões
+\renewcommand{\questionshook}{%
+  \setlength{\itemsep}{1.2em}%
+  \setlength{\labelwidth}{-4.7pt}%
+  \setlength{\leftmargin}{0pt}%
+}
+
+% Customiza as opções para alinhar com o texto
+\renewcommand{\choiceshook}{%
+  \setlength{\itemsep}{0.5em}%
+  \setlength{\labelwidth}{25pt}% Aumentado para "A) "
+  \setlength{\leftmargin}{17pt}%
+  \setlength{\itemindent}{0pt}%
+}
+% Redefine o formato da questão
+\renewcommand{\questionlabel}{\textbf{Questão \thequestion:}}
+
+% Formato SIMPLES para as alternativas: A), B), C), etc.
+\renewcommand{\choicelabel}{\alph{choice}) }
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\large Titulo}
+\end{center}
+
+
+\begin{questions}
+
+BEGINOFQUESTIONS
+
+\end{questions}
+
+
+\begin{center}
+    \textbf{\scriptsize --- FIM ---}
+\end{center}
+
+\end{document}
